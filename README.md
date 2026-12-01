@@ -101,6 +101,7 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 ### Screenshots, Media & Design
 
 - [CleanShot X](https://cleanshot.com/pricing) - $35 - [License](https://cleanshot.com/eula) `AI`
+- [Cleanss](https://cleanss.app/) - $19 - [License](https://cleanss.app/terms)
 - [Doppelgone](https://doppelgone.app) - $9.99 - [License](https://doppelgone.app/terms) `AI`
 - [MacWhisper](https://www.macwhisper.com/) - 64€ - [License](https://www.macwhisper.com/) `AI`
 - [Pixelmator Pro](https://apps.apple.com/us/app/pixelmator-pro/id1289583905) - [License](https://apps.apple.com/us/app/pixelmator-pro/id1289583905) `AI`
