@@ -100,6 +100,7 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 
 ### Screenshots, Media & Design
 
+- [AutoZoom](https://autozoom.app/) - $69 - [License](https://autozoom.app/terms) `AI`
 - [CleanShot X](https://cleanshot.com/pricing) - $35 - [License](https://cleanshot.com/eula) `AI`
 - [Doppelgone](https://doppelgone.app) - $9.99 - [License](https://doppelgone.app/terms) `AI`
 - [MacWhisper](https://www.macwhisper.com/) - 64€ - [License](https://www.macwhisper.com/) `AI`
