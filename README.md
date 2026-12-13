@@ -97,6 +97,7 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 - [DaisyDisk](https://daisydiskapp.com/) - $9.99 - [License](https://daisydiskapp.com/eula)
 - [Default Folder X](https://www.stclairsoft.com/DefaultFolderX/) - $39.95 - [License](https://www.stclairsoft.com/DefaultFolderX/faq.html)
 - [ForkLift](https://binarynights.com/store) - $19.95 - [License](https://binarynights.com/store)
+- [SiftMac](https://siftmac.com/) - $12 - [License](https://siftmac.com/terms)
 - [Transmit](https://panic.com/transmit/) - $45 - [License](https://panic.com/transmit/)
 
 ### Screenshots, Media & Design
