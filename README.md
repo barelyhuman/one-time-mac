@@ -87,6 +87,7 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 
 - [AltTab](https://alt-tab.app/pricing) - $24.99 - [License](https://alt-tab.app/terms)
 - [BetterTouchTool](https://folivora.ai/) - $25 - [License](https://folivora.ai/)
+- [Klakk](https://tryklakk.com/en/download/#website-mac) - $6.99 - [License](https://tryklakk.com/en/terms/#license)
 - [Little Notch](https://littlenotch.app/) - $5 - [License](https://littlenotch.app/terms)
 - [Lunar](https://lunar.fyi/) - $23 - [License](https://lunar.fyi/eula)
 - [Moom](https://manytricks.com/moom/) - $15 - [License](https://manytricks.com/moom/)
