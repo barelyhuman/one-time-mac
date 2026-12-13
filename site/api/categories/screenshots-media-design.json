@@ -1,9 +1,24 @@
 {
-  "generated_at": "2026-11-28T11:25:07.993Z",
+  "generated_at": "2026-12-13T08:46:46.273Z",
   "name": "Screenshots, Media & Design",
   "slug": "screenshots-media-design",
-  "count": 5,
+  "count": 7,
   "products": [
+    {
+      "name": "AutoZoom",
+      "slug": "autozoom",
+      "url": "https://autozoom.app/",
+      "price": "$69",
+      "currency": "USD",
+      "price_value": 69,
+      "license_url": "https://autozoom.app/terms",
+      "category": "Screenshots, Media & Design",
+      "category_slug": "screenshots-media-design",
+      "tags": [
+        "ai"
+      ],
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
     {
       "name": "CleanShot X",
       "slug": "cleanshot-x",
@@ -17,7 +32,20 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
+    {
+      "name": "Cleanss",
+      "slug": "cleanss",
+      "url": "https://cleanss.app/",
+      "price": "$19",
+      "currency": "USD",
+      "price_value": 19,
+      "license_url": "https://cleanss.app/terms",
+      "category": "Screenshots, Media & Design",
+      "category_slug": "screenshots-media-design",
+      "tags": [],
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Doppelgone",
@@ -32,7 +60,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "MacWhisper",
@@ -47,7 +75,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Pixelmator Pro",
@@ -62,7 +90,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Scribbble",
@@ -75,7 +103,7 @@
       "category": "Screenshots, Media & Design",
       "category_slug": "screenshots-media-design",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T11:25:07.993Z",
-  "count": 35,
+  "generated_at": "2026-12-13T08:46:46.273Z",
+  "count": 40,
   "products": [
     {
       "name": "BBEdit",
@@ -15,7 +15,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Charles Proxy",
@@ -28,7 +28,7 @@
       "category": "Developer Tools",
       "category_slug": "developer-tools",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Fork",
@@ -41,7 +41,7 @@
       "category": "Developer Tools",
       "category_slug": "developer-tools",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Nova",
@@ -54,7 +54,7 @@
       "category": "Developer Tools",
       "category_slug": "developer-tools",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Paw",
@@ -67,7 +67,7 @@
       "category": "Developer Tools",
       "category_slug": "developer-tools",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Proxyman",
@@ -82,7 +82,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Sublime Merge",
@@ -95,7 +95,7 @@
       "category": "Developer Tools",
       "category_slug": "developer-tools",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Sublime Text",
@@ -108,7 +108,7 @@
       "category": "Developer Tools",
       "category_slug": "developer-tools",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "TablePlus",
@@ -123,7 +123,22 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
+    {
+      "name": "Wow Keywords",
+      "slug": "wow-keywords",
+      "url": "https://wowkeywords.com",
+      "price": "$99",
+      "currency": "USD",
+      "price_value": 99,
+      "license_url": "https://wowkeywords.com/tos",
+      "category": "Developer Tools",
+      "category_slug": "developer-tools",
+      "tags": [
+        "ai"
+      ],
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Alfred",
@@ -136,7 +151,7 @@
       "category": "Productivity & Automation",
       "category_slug": "productivity-automation",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "ClipsPal",
@@ -151,7 +166,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Hazel",
@@ -164,7 +179,7 @@
       "category": "Productivity & Automation",
       "category_slug": "productivity-automation",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Keyboard Maestro",
@@ -177,7 +192,7 @@
       "category": "Productivity & Automation",
       "category_slug": "productivity-automation",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Soulver",
@@ -190,7 +205,7 @@
       "category": "Productivity & Automation",
       "category_slug": "productivity-automation",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "TaskPaper",
@@ -203,7 +218,7 @@
       "category": "Productivity & Automation",
       "category_slug": "productivity-automation",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Things 3",
@@ -216,7 +231,7 @@
       "category": "Productivity & Automation",
       "category_slug": "productivity-automation",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Wow Keywords",
@@ -231,7 +246,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "DEVONthink",
@@ -246,7 +261,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "iA Writer",
@@ -259,7 +274,7 @@
       "category": "Writing & Notes",
       "category_slug": "writing-notes",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Typora",
@@ -274,7 +289,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "AltTab",
@@ -287,7 +302,7 @@
       "category": "Window & Menu Bar Utilities",
       "category_slug": "window-menu-bar-utilities",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "BetterTouchTool",
@@ -300,7 +315,33 @@
       "category": "Window & Menu Bar Utilities",
       "category_slug": "window-menu-bar-utilities",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
+    {
+      "name": "Klakk",
+      "slug": "klakk",
+      "url": "https://tryklakk.com/en/download/#website-mac",
+      "price": "$6.99",
+      "currency": "USD",
+      "price_value": 6.99,
+      "license_url": "https://tryklakk.com/en/terms/#license",
+      "category": "Window & Menu Bar Utilities",
+      "category_slug": "window-menu-bar-utilities",
+      "tags": [],
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
+    {
+      "name": "Little Notch",
+      "slug": "little-notch",
+      "url": "https://littlenotch.app/",
+      "price": "$5",
+      "currency": "USD",
+      "price_value": 5,
+      "license_url": "https://littlenotch.app/terms",
+      "category": "Window & Menu Bar Utilities",
+      "category_slug": "window-menu-bar-utilities",
+      "tags": [],
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Lunar",
@@ -313,7 +354,7 @@
       "category": "Window & Menu Bar Utilities",
       "category_slug": "window-menu-bar-utilities",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Moom",
@@ -326,7 +367,7 @@
       "category": "Window & Menu Bar Utilities",
       "category_slug": "window-menu-bar-utilities",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "DaisyDisk",
@@ -339,7 +380,7 @@
       "category": "Files & Storage",
       "category_slug": "files-storage",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Default Folder X",
@@ -352,7 +393,7 @@
       "category": "Files & Storage",
       "category_slug": "files-storage",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "ForkLift",
@@ -365,7 +406,7 @@
       "category": "Files & Storage",
       "category_slug": "files-storage",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Transmit",
@@ -378,7 +419,22 @@
       "category": "Files & Storage",
       "category_slug": "files-storage",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
+    {
+      "name": "AutoZoom",
+      "slug": "autozoom",
+      "url": "https://autozoom.app/",
+      "price": "$69",
+      "currency": "USD",
+      "price_value": 69,
+      "license_url": "https://autozoom.app/terms",
+      "category": "Screenshots, Media & Design",
+      "category_slug": "screenshots-media-design",
+      "tags": [
+        "ai"
+      ],
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "CleanShot X",
@@ -393,7 +449,20 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
+    {
+      "name": "Cleanss",
+      "slug": "cleanss",
+      "url": "https://cleanss.app/",
+      "price": "$19",
+      "currency": "USD",
+      "price_value": 19,
+      "license_url": "https://cleanss.app/terms",
+      "category": "Screenshots, Media & Design",
+      "category_slug": "screenshots-media-design",
+      "tags": [],
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Doppelgone",
@@ -408,7 +477,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "MacWhisper",
@@ -423,7 +492,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Pixelmator Pro",
@@ -438,7 +507,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Scribbble",
@@ -451,7 +520,7 @@
       "category": "Screenshots, Media & Design",
       "category_slug": "screenshots-media-design",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Little Snitch",
@@ -464,7 +533,7 @@
       "category": "Network & Security",
       "category_slug": "network-security",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Wipr 2",
@@ -477,7 +546,7 @@
       "category": "Network & Security",
       "category_slug": "network-security",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     }
   ]
 }

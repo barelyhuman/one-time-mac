@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T11:25:07.993Z",
+  "generated_at": "2026-12-13T08:46:46.273Z",
   "tag": "ai",
   "label": "AI",
-  "count": 11,
+  "count": 13,
   "url": "https://barelyhuman.github.io/one-time-mac/api/tags/ai.json",
   "products": [
     {
@@ -18,7 +18,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Proxyman",
@@ -33,7 +33,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "TablePlus",
@@ -48,7 +48,22 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
+    {
+      "name": "Wow Keywords",
+      "slug": "wow-keywords",
+      "url": "https://wowkeywords.com",
+      "price": "$99",
+      "currency": "USD",
+      "price_value": 99,
+      "license_url": "https://wowkeywords.com/tos",
+      "category": "Developer Tools",
+      "category_slug": "developer-tools",
+      "tags": [
+        "ai"
+      ],
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "ClipsPal",
@@ -63,7 +78,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Wow Keywords",
@@ -78,7 +93,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "DEVONthink",
@@ -93,7 +108,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Typora",
@@ -108,7 +123,22 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
+    {
+      "name": "AutoZoom",
+      "slug": "autozoom",
+      "url": "https://autozoom.app/",
+      "price": "$69",
+      "currency": "USD",
+      "price_value": 69,
+      "license_url": "https://autozoom.app/terms",
+      "category": "Screenshots, Media & Design",
+      "category_slug": "screenshots-media-design",
+      "tags": [
+        "ai"
+      ],
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "CleanShot X",
@@ -123,7 +153,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Doppelgone",
@@ -138,7 +168,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "MacWhisper",
@@ -153,7 +183,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Pixelmator Pro",
@@ -168,7 +198,7 @@
       "tags": [
         "ai"
       ],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     }
   ]
 }

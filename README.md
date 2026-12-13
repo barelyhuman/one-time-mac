@@ -65,6 +65,7 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 - [Sublime Merge](https://www.sublimehq.com/store/merge) - $99 - [License](https://www.sublimehq.com/eula)
 - [Sublime Text](https://www.sublimehq.com/store/text) - $99 - [License](https://www.sublimehq.com/eula)
 - [TablePlus](https://tableplus.com/pricing) - $99 - [License](https://tableplus.com/blog/2018/01/license-agreement.html) `AI`
+- [Wow Keywords](https://wowkeywords.com) - $99 - [License](https://wowkeywords.com/tos) `AI`
 
 ### Productivity & Automation
 
@@ -75,7 +76,6 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 - [Soulver](https://soulver.app/) - $59 - [License](https://soulver.app/)
 - [TaskPaper](https://www.taskpaper.com) - $24 - [License](https://support.hogbaysoftware.com/t/how-does-my-license-work/2665?u=jessegrosjean)
 - [Things 3](https://apps.apple.com/us/app/things-3/id904280696) - [License](https://apps.apple.com/us/app/things-3/id904280696)
-- [Wow Keywords](https://wowkeywords.com) - $99 - [License](https://wowkeywords.com/tos) `AI`
 
 ### Writing & Notes
 
