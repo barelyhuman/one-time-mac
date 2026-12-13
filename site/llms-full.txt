@@ -2,7 +2,7 @@
 
 A community sourced set of products for Mac that have a one time lifetime license
 
-Generated: 2026-11-28T11:25:07.993Z
+Generated: 2026-12-13T08:46:46.273Z
 
 ## Developer Tools
 
@@ -15,6 +15,7 @@ Generated: 2026-11-28T11:25:07.993Z
 - [Sublime Merge](https://www.sublimehq.com/store/merge) — $99 — [License](https://www.sublimehq.com/eula)
 - [Sublime Text](https://www.sublimehq.com/store/text) — $99 — [License](https://www.sublimehq.com/eula)
 - [TablePlus](https://tableplus.com/pricing) — $99 — [License](https://tableplus.com/blog/2018/01/license-agreement.html) — tags: ai
+- [Wow Keywords](https://wowkeywords.com) — $99 — [License](https://wowkeywords.com/tos) — tags: ai
 
 ## Productivity & Automation
 
@@ -37,6 +38,8 @@ Generated: 2026-11-28T11:25:07.993Z
 
 - [AltTab](https://alt-tab.app/pricing) — $24.99 — [License](https://alt-tab.app/terms)
 - [BetterTouchTool](https://folivora.ai/) — $25 — [License](https://folivora.ai/)
+- [Klakk](https://tryklakk.com/en/download/#website-mac) — $6.99 — [License](https://tryklakk.com/en/terms/#license)
+- [Little Notch](https://littlenotch.app/) — $5 — [License](https://littlenotch.app/terms)
 - [Lunar](https://lunar.fyi/) — $23 — [License](https://lunar.fyi/eula)
 - [Moom](https://manytricks.com/moom/) — $15 — [License](https://manytricks.com/moom/)
 
@@ -49,7 +52,9 @@ Generated: 2026-11-28T11:25:07.993Z
 
 ## Screenshots, Media & Design
 
+- [AutoZoom](https://autozoom.app/) — $69 — [License](https://autozoom.app/terms) — tags: ai
 - [CleanShot X](https://cleanshot.com/pricing) — $35 — [License](https://cleanshot.com/eula) — tags: ai
+- [Cleanss](https://cleanss.app/) — $19 — [License](https://cleanss.app/terms)
 - [Doppelgone](https://doppelgone.app) — $9.99 — [License](https://doppelgone.app/terms) — tags: ai
 - [MacWhisper](https://www.macwhisper.com/) — 64€ — [License](https://www.macwhisper.com/) — tags: ai
 - [Pixelmator Pro](https://apps.apple.com/us/app/pixelmator-pro/id1289583905) — — — [License](https://apps.apple.com/us/app/pixelmator-pro/id1289583905) — tags: ai

@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-28T11:25:07.993Z",
+  "generated_at": "2026-12-13T08:46:46.273Z",
   "name": "Window & Menu Bar Utilities",
   "slug": "window-menu-bar-utilities",
-  "count": 4,
+  "count": 6,
   "products": [
     {
       "name": "AltTab",
@@ -15,7 +15,7 @@
       "category": "Window & Menu Bar Utilities",
       "category_slug": "window-menu-bar-utilities",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "BetterTouchTool",
@@ -28,7 +28,33 @@
       "category": "Window & Menu Bar Utilities",
       "category_slug": "window-menu-bar-utilities",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
+    {
+      "name": "Klakk",
+      "slug": "klakk",
+      "url": "https://tryklakk.com/en/download/#website-mac",
+      "price": "$6.99",
+      "currency": "USD",
+      "price_value": 6.99,
+      "license_url": "https://tryklakk.com/en/terms/#license",
+      "category": "Window & Menu Bar Utilities",
+      "category_slug": "window-menu-bar-utilities",
+      "tags": [],
+      "generated_at": "2026-12-13T08:46:46.273Z"
+    },
+    {
+      "name": "Little Notch",
+      "slug": "little-notch",
+      "url": "https://littlenotch.app/",
+      "price": "$5",
+      "currency": "USD",
+      "price_value": 5,
+      "license_url": "https://littlenotch.app/terms",
+      "category": "Window & Menu Bar Utilities",
+      "category_slug": "window-menu-bar-utilities",
+      "tags": [],
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Lunar",
@@ -41,7 +67,7 @@
       "category": "Window & Menu Bar Utilities",
       "category_slug": "window-menu-bar-utilities",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     },
     {
       "name": "Moom",
@@ -54,7 +80,7 @@
       "category": "Window & Menu Bar Utilities",
       "category_slug": "window-menu-bar-utilities",
       "tags": [],
-      "generated_at": "2026-11-28T11:25:07.993Z"
+      "generated_at": "2026-12-13T08:46:46.273Z"
     }
   ]
 }

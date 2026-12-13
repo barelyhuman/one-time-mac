@@ -191,6 +191,25 @@
       ]
     },
     {
+      "name": "Wow Keywords",
+      "slug": "wow-keywords",
+      "productUrl": "https://wowkeywords.com",
+      "category": "Developer Tools",
+      "categorySlug": "developer-tools",
+      "price": "$99",
+      "priceSort": {
+        "currency": "$",
+        "value": 99,
+        "missing": false,
+        "raw": "$99"
+      },
+      "licenseUrl": "https://wowkeywords.com/tos",
+      "licenseLabel": "License",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "name": "Alfred",
       "slug": "alfred",
       "productUrl": "https://www.alfredapp.com/powerpack/",
@@ -419,6 +438,40 @@
       "tags": []
     },
     {
+      "name": "Klakk",
+      "slug": "klakk",
+      "productUrl": "https://tryklakk.com/en/download/#website-mac",
+      "category": "Window & Menu Bar Utilities",
+      "categorySlug": "window-menu-bar-utilities",
+      "price": "$6.99",
+      "priceSort": {
+        "currency": "$",
+        "value": 6.99,
+        "missing": false,
+        "raw": "$6.99"
+      },
+      "licenseUrl": "https://tryklakk.com/en/terms/#license",
+      "licenseLabel": "License",
+      "tags": []
+    },
+    {
+      "name": "Little Notch",
+      "slug": "little-notch",
+      "productUrl": "https://littlenotch.app/",
+      "category": "Window & Menu Bar Utilities",
+      "categorySlug": "window-menu-bar-utilities",
+      "price": "$5",
+      "priceSort": {
+        "currency": "$",
+        "value": 5,
+        "missing": false,
+        "raw": "$5"
+      },
+      "licenseUrl": "https://littlenotch.app/terms",
+      "licenseLabel": "License",
+      "tags": []
+    },
+    {
       "name": "Lunar",
       "slug": "lunar",
       "productUrl": "https://lunar.fyi/",
@@ -521,6 +574,25 @@
       "tags": []
     },
     {
+      "name": "AutoZoom",
+      "slug": "autozoom",
+      "productUrl": "https://autozoom.app/",
+      "category": "Screenshots, Media & Design",
+      "categorySlug": "screenshots-media-design",
+      "price": "$69",
+      "priceSort": {
+        "currency": "$",
+        "value": 69,
+        "missing": false,
+        "raw": "$69"
+      },
+      "licenseUrl": "https://autozoom.app/terms",
+      "licenseLabel": "License",
+      "tags": [
+        "ai"
+      ]
+    },
+    {
       "name": "CleanShot X",
       "slug": "cleanshot-x",
       "productUrl": "https://cleanshot.com/pricing",
@@ -538,6 +610,23 @@
       "tags": [
         "ai"
       ]
+    },
+    {
+      "name": "Cleanss",
+      "slug": "cleanss",
+      "productUrl": "https://cleanss.app/",
+      "category": "Screenshots, Media & Design",
+      "categorySlug": "screenshots-media-design",
+      "price": "$19",
+      "priceSort": {
+        "currency": "$",
+        "value": 19,
+        "missing": false,
+        "raw": "$19"
+      },
+      "licenseUrl": "https://cleanss.app/terms",
+      "licenseLabel": "License",
+      "tags": []
     },
     {
       "name": "Doppelgone",
@@ -646,5 +735,5 @@
       "tags": []
     }
   ],
-  "generatedAt": "2026-11-28T11:25:07.993Z"
+  "generatedAt": "2026-12-13T08:46:46.273Z"
 }
