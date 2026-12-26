@@ -73,6 +73,7 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 - [ClipsPal](https://www.clipspal.com) - $69 - [License](https://www.clipspal.com/tos) `AI`
 - [Hazel](https://store.noodlesoft.com/store/) - $42 - [License](https://store.noodlesoft.com/store/)
 - [Keyboard Maestro](https://www.keyboardmaestro.com/main/) - $36 - [License](https://www.keyboardmaestro.com/main/)
+- [Slashtype](https://slashtype.co/pricing) - $39 - [License](https://slashtype.co/legal/terms)
 - [Soulver](https://soulver.app/) - $59 - [License](https://soulver.app/)
 - [TaskPaper](https://www.taskpaper.com) - $24 - [License](https://support.hogbaysoftware.com/t/how-does-my-license-work/2665?u=jessegrosjean)
 - [Things 3](https://apps.apple.com/us/app/things-3/id904280696) - [License](https://apps.apple.com/us/app/things-3/id904280696)
