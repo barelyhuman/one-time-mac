@@ -70,6 +70,7 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 ### Productivity & Automation
 
 - [Alfred](https://www.alfredapp.com/powerpack/) - £40 - [License](https://www.alfredapp.com/help/powerpack/license-types/)
+- [Bolt](https://desktopgoods.app/apps/bolt) - $29 - [License](https://desktopgoods.app/terms)
 - [ClipsPal](https://www.clipspal.com) - $69 - [License](https://www.clipspal.com/tos) `AI`
 - [Hazel](https://store.noodlesoft.com/store/) - $42 - [License](https://store.noodlesoft.com/store/)
 - [Keyboard Maestro](https://www.keyboardmaestro.com/main/) - $36 - [License](https://www.keyboardmaestro.com/main/)
@@ -87,10 +88,12 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 
 - [AltTab](https://alt-tab.app/pricing) - $24.99 - [License](https://alt-tab.app/terms)
 - [BetterTouchTool](https://folivora.ai/) - $25 - [License](https://folivora.ai/)
+- [Governor](https://desktopgoods.app/apps/governor) - $4.99 - [License](https://desktopgoods.app/terms)
 - [Klakk](https://tryklakk.com/en/download/#website-mac) - $6.99 - [License](https://tryklakk.com/en/terms/#license)
 - [Little Notch](https://littlenotch.app/) - $5 - [License](https://littlenotch.app/terms)
 - [Lunar](https://lunar.fyi/) - $23 - [License](https://lunar.fyi/eula)
 - [Moom](https://manytricks.com/moom/) - $15 - [License](https://manytricks.com/moom/)
+- [Tuck](https://desktopgoods.app/apps/tuck) - $4.99 - [License](https://desktopgoods.app/terms)
 
 ### Files & Storage
 
@@ -106,8 +109,10 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 - [CleanShot X](https://cleanshot.com/pricing) - $35 - [License](https://cleanshot.com/eula) `AI`
 - [Cleanss](https://cleanss.app/) - $19 - [License](https://cleanss.app/terms)
 - [Doppelgone](https://doppelgone.app) - $9.99 - [License](https://doppelgone.app/terms) `AI`
+- [Lift](https://desktopgoods.app/apps/lift) - $4.99 - [License](https://desktopgoods.app/terms) `AI`
 - [MacWhisper](https://www.macwhisper.com/) - 64€ - [License](https://www.macwhisper.com/) `AI`
 - [Pixelmator Pro](https://apps.apple.com/us/app/pixelmator-pro/id1289583905) - [License](https://apps.apple.com/us/app/pixelmator-pro/id1289583905) `AI`
+- [Reel](https://desktopgoods.app/apps/reel) - $39 - [License](https://desktopgoods.app/terms)
 - [Scribbble](https://www.scribbble.app/pricing) - $12 - [License](https://www.scribbble.app/pricing)
 
 ### Network & Security
