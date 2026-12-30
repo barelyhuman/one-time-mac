@@ -80,6 +80,7 @@ Tag index: [api/tags/ai.json](https://barelyhuman.github.io/one-time-mac/api/tag
 ### Writing & Notes
 
 - [DEVONthink](https://www.devontechnologies.com/apps/devonthink) - $74 - [License](https://www.devontechnologies.com/legal) `AI`
+- [Folia for Mac](https://www.foliapad.com/) - $19.99 - [License](https://www.foliapad.com/terms)
 - [iA Writer](https://ia.net/writer/pricing) - $49.99 - [License](https://ia.net/writer/pricing)
 - [Typora](https://typora.io/) - $14.99 - [License and Information](https://support.typora.io/activation) `AI`
 
